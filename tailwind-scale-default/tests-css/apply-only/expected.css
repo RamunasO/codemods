@@ -1,0 +1,7 @@
+@layer components {
+  .file-grid {
+    @apply grid gap-4.5 md:gap-3.5 mt-2.5 -mx-1 ring-2;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    content: "gap-18";
+  }
+}

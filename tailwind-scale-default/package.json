@@ -1,0 +1,16 @@
+{
+  "name": "tailwind-scale-default",
+  "version": "0.1.0",
+  "description": "Tailwind old pixel scale to default scale",
+  "type": "module",
+  "scripts": {
+    "test": "npm run test:tsx && npm run test:css",
+    "test:tsx": "npx codemod@latest jssg test -l tsx ./scripts/codemod.ts ./tests",
+    "test:css": "npx codemod@latest jssg test -l css ./scripts/codemod.ts ./tests-css",
+    "check-types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@codemod.com/jssg-types": "latest",
+    "typescript": "latest"
+  }
+}

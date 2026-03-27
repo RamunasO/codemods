@@ -1,0 +1,19 @@
+schema_version: "1.0"
+
+name: "tailwind-scale-default"
+version: "0.1.0"
+description: "Tailwind old pixel scale to default scale"
+author: "RamunasO <93204503+RamunasO@users.noreply.github.com>"
+license: "UNLICENSED"
+workflow: "workflow.yaml"
+
+targets:
+  languages: ["tsx", "typescript"]
+
+keywords: ["transformation", "migration"]
+
+registry:
+  access: "private"
+  visibility: "private"
+
+capabilities: []

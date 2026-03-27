@@ -1,0 +1,36 @@
+{
+  "tailwind-scale-migration-file-stats": [
+    {
+      "cardinality": {
+        "status": "changed"
+      },
+      "count": 1
+    }
+  ],
+  "tailwind-scale-migration-token-stats": [
+    {
+      "cardinality": {
+        "type": "changed"
+      },
+      "count": 2
+    },
+    {
+      "cardinality": {
+        "type": "skipped_dynamic"
+      },
+      "count": 1
+    },
+    {
+      "cardinality": {
+        "type": "skipped_excluded_prefix"
+      },
+      "count": 0
+    },
+    {
+      "cardinality": {
+        "type": "skipped_out_of_scope"
+      },
+      "count": 0
+    }
+  ]
+}
